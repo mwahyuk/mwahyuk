@@ -2,7 +2,7 @@
 
 # mwahyuk
 
-**Pembuat aplikasi desktop & web** · Indonesia
+**Desktop & web app builder** · Indonesia
 
 <a href="https://github.com/mwahyuk/renear-releases"><img src="https://img.shields.io/badge/Renear-1a1b26?style=for-the-badge&logo=tauri&logoColor=7dcfff" alt="Renear" /></a>
 <a href="https://github.com/mwahyuk/renclip-releases"><img src="https://img.shields.io/badge/RenClip-1a1b26?style=for-the-badge&logo=youtubeshorts&logoColor=bb9af7" alt="RenClip" /></a>
@@ -14,50 +14,50 @@
 
 ---
 
-## Tentang
+## About
 
-Saya membuat aplikasi untuk pekerjaan sehari-hari: **merekam dan merangkum rapat**, **mengolah video**, dan **sistem kecil** yang menggantikan catatan manual di kantor maupun usaha.
+I build apps for everyday work: **recording and summarizing meetings**, **turning videos into clips**, and **small systems** that replace manual record-keeping in offices and small businesses.
 
-Kebanyakan berjalan di Windows sebagai aplikasi desktop, atau di web sebagai aplikasi yang bisa langsung dipakai dari HP.
+Most of them run on Windows as desktop apps, or on the web as apps you can use straight from your phone.
 
 ---
 
-## Aplikasi
+## Apps
 
 <table>
   <tr>
     <td width="72" align="center" valign="top">
-      <a href="https://github.com/mwahyuk/renear-releases"><img src="https://raw.githubusercontent.com/mwahyuk/renear-releases/main/assets/logo.svg" width="56" height="56" alt="Logo Renear" /></a>
+      <a href="https://github.com/mwahyuk/renear-releases"><img src="https://raw.githubusercontent.com/mwahyuk/renear-releases/main/assets/logo.svg" width="56" height="56" alt="Renear logo" /></a>
     </td>
     <td valign="top">
       <a href="https://github.com/mwahyuk/renear-releases"><b>Renear</b></a><br />
-      Merekam rapat (mikrofon dan suara Zoom/Teams sekaligus), mentranskrip otomatis, lalu menyusun notulen atau laporan ke Word dan PDF dengan template kantor. Ada pencarian di semua rapat, impor undangan kalender, dan sinkronisasi antar komputer.<br />
+      Records meetings (microphone and Zoom/Teams audio at once), transcribes them automatically, then drafts minutes or reports into Word and PDF using your office templates. Includes search across every meeting, calendar invite import, and sync between computers.<br />
       <sub>Tauri · Rust · Svelte · Cloudflare Workers</sub>
     </td>
   </tr>
   <tr>
     <td width="72" align="center" valign="top">
-      <a href="https://github.com/mwahyuk/renclip-releases"><img src="https://raw.githubusercontent.com/mwahyuk/renclip-releases/main/assets/logo.svg" width="56" height="56" alt="Logo RenClip" /></a>
+      <a href="https://github.com/mwahyuk/renclip-releases"><img src="https://raw.githubusercontent.com/mwahyuk/renclip-releases/main/assets/logo.svg" width="56" height="56" alt="RenClip logo" /></a>
     </td>
     <td valign="top">
       <a href="https://github.com/mwahyuk/renclip-releases"><b>RenClip</b></a><br />
-      Mengubah video panjang (YouTube, Twitch, Google Drive, atau file sendiri) menjadi klip vertikal untuk TikTok, Shorts, dan Reels, dengan caption per kata dan wajah yang tetap di tengah.<br />
-      <sub>Dikembangkan dari <a href="https://github.com/galihjuansaputra/cheat-clip-pro">Cheat Clip PRO</a> karya Galih Prastya Juansaputra</sub>
+      Turns long videos (YouTube, Twitch, Google Drive or your own files) into vertical clips for TikTok, Shorts and Reels, with word-by-word captions and the speaker's face kept in frame.<br />
+      <sub>Built on <a href="https://github.com/galihjuansaputra/cheat-clip-pro">Cheat Clip PRO</a> by Galih Prastya Juansaputra</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## Proyek terbuka
+## Open projects
 
-| Proyek | Isinya |
+| Project | What it does |
 | --- | --- |
-| [Ritme Penyelamat](https://github.com/mwahyuk/ritme-penyelamat) | Latihan ritme kompresi dada CPR di browser, tanpa internet. Dibuat untuk IBM AI Builders Challenge. |
-| [Roti Dampit ERP](https://github.com/mwahyuk/rotidampit) | Sistem operasional UMKM roti: kasir, gudang, produksi, dan laporan, dengan hak akses per peran. [Coba](https://rotidampit.vercel.app) |
-| [Kiddo Games](https://github.com/mwahyuk/kids-games) | Sembilan game edukasi untuk anak 4–6 tahun, bisa dipasang di tablet dan dimainkan offline. [Coba](https://kids-games-mwahyuk.vercel.app) |
-| [CDI Vue Starter](https://github.com/mwahyuk/cdi-vue-starter) | Template awal aplikasi Vue 3 + Tailwind v4 dengan komponen INA Digital Design System bertema BPOM CDI. |
-| [DataBot Analyst](https://github.com/mwahyuk/databot-analyst-public) | Chatbot analisis data: pertanyaan dalam Bahasa Indonesia dijawab dengan grafik, kartu ringkasan, dan tabel. |
+| [Ritme Penyelamat](https://github.com/mwahyuk/ritme-penyelamat) | CPR chest-compression rhythm trainer that runs in the browser, offline. Built for the IBM AI Builders Challenge. |
+| [Roti Dampit ERP](https://github.com/mwahyuk/rotidampit) | Operations system for a small bakery: point of sale, warehouse, production and reports, with role-based access. [Try it](https://rotidampit.vercel.app) |
+| [Kiddo Games](https://github.com/mwahyuk/kids-games) | Nine learning games for children aged 4–6, installable on a tablet and playable offline. [Try it](https://kids-games-mwahyuk.vercel.app) |
+| [CDI Vue Starter](https://github.com/mwahyuk/cdi-vue-starter) | Vue 3 + Tailwind v4 starter template with INA Digital Design System components themed for BPOM CDI. |
+| [DataBot Analyst](https://github.com/mwahyuk/databot-analyst-public) | Data analysis chatbot: questions asked in Indonesian are answered with charts, summary cards and tables. |
 
 ---
 
