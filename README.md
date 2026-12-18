@@ -5,8 +5,6 @@
 **Desktop & web app builder** · Bogor, Indonesia
 
 <a href="https://way.web.id"><img src="https://img.shields.io/badge/way.web.id-1a1b26?style=for-the-badge&logo=googlechrome&logoColor=9ece6a" alt="Website" /></a>
-<a href="https://github.com/mwahyuk/renear-releases"><img src="https://img.shields.io/badge/Renear-1a1b26?style=for-the-badge&logo=tauri&logoColor=7dcfff" alt="Renear" /></a>
-<a href="https://github.com/mwahyuk/renclip-releases"><img src="https://img.shields.io/badge/RenClip-1a1b26?style=for-the-badge&logo=youtubeshorts&logoColor=bb9af7" alt="RenClip" /></a>
 <a href="https://tiktok.com/@akun.mwahyuk"><img src="https://img.shields.io/badge/TikTok-1a1b26?style=for-the-badge&logo=tiktok&logoColor=f7768e" alt="TikTok" /></a>
 <a href="https://instagram.com/mwahyu_kurniawan"><img src="https://img.shields.io/badge/Instagram-1a1b26?style=for-the-badge&logo=instagram&logoColor=ff9e64" alt="Instagram" /></a>
 <a href="https://x.com/wahyuway_22"><img src="https://img.shields.io/badge/X-1a1b26?style=for-the-badge&logo=x&logoColor=c0caf5" alt="X" /></a>
