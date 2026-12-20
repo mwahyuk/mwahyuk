@@ -19,6 +19,8 @@ I build apps for everyday work: **recording and summarizing meetings**, **turnin
 
 Most of them run on Windows as desktop apps, or on the web as apps you can use straight from your phone.
 
+At work I also build and maintain data and dashboard apps for a government agency, from the database side to the screens people use every day.
+
 ---
 
 ## Apps
@@ -45,6 +47,23 @@ Most of them run on Windows as desktop apps, or on the web as apps you can use s
     </td>
   </tr>
 </table>
+
+---
+
+## Private and work projects
+
+The code for these is private, so they are described here instead of linked.
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **BCC (Badan POM Command Center)** | Portal and dashboard hub of Badan POM. I took over the production code and am modernizing it: upgraded to Laravel 13 and PHP 8.4, moved the screens to Vue 3 with Inertia, tightened security across the app, and rebuilt the dashboard viewer so Tableau dashboards are embedded through trusted tickets and fit the screen. | Laravel · PHP · Vue · Inertia · MySQL · Docker · Tableau |
+| **Data Dictionary Generator** | Builds a data element standard (data dictionary) from uploaded spreadsheets and CSV files. Runs fully offline with a local LLM and RAG; every AI draft has to be reviewed by a person before it becomes final. Exports to CSV, Excel and PDF. | Python · FastAPI · React · Ollama · ChromaDB |
+| **Story Tale** | Validation and judging app for a data storytelling competition, with separate roles for validators, judges and the organizer. | Next.js · Supabase |
+| **CDI Styles** | Design system package that themes the INA Digital Design System components for BPOM CDI, so internal Vue apps share one look. | Vue 3 · Tailwind CSS v4 |
+| **Bis Jemputan** | Office shuttle bus manager: buses, pick-up points and times, weekly ride choices, monthly fees and cash book. Sign-in with passkeys and two-factor codes. | React · Express · SQLite |
+| **Konsumsi Rapat** | Records meeting catering per employee and enforces the rule of one meal or snack of each kind per person per day. | React · Express · SQLite |
+| **WayDrive** | File delivery and media streaming gateway that stores files on Telegram, used by my personal assistant apps. | Go · Vercel |
+| **Way Health** | Zepp OS mini app for the Amazfit Active 2 that syncs heart rate, SpO2, sleep and activity data to my assistant every hour. | Zepp OS |
 
 ---
 
