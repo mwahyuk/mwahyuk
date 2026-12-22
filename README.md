@@ -46,6 +46,16 @@ At work I also build and maintain data and dashboard apps for a government agenc
       <sub>Built on <a href="https://github.com/galihjuansaputra/cheat-clip-pro">Cheat Clip PRO</a> by Galih Prastya Juansaputra</sub>
     </td>
   </tr>
+  <tr>
+    <td width="72" align="center" valign="top">
+      <a href="https://github.com/mwahyuk/renisland-releases"><img src="https://raw.githubusercontent.com/mwahyuk/renisland-releases/main/assets/logo/renisland-icon.svg" width="56" height="56" alt="RenIsland logo" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/mwahyuk/renisland-releases"><b>RenIsland</b></a><br />
+      Puts a dynamic island at the top of the Windows screen, with music, timers, notifications and over 30 small tools. An optional top bar and dock can replace the Windows taskbar. Free and open source (GPL-3.0).<br />
+      <sub>Tauri · Rust · React · Built on <a href="https://github.com/andrealo20/crest">Crest</a> by Andrea Loroni</sub>
+    </td>
+  </tr>
 </table>
 
 ---
