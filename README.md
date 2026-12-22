@@ -43,7 +43,7 @@ At work I also build and maintain data and dashboard apps for a government agenc
     <td valign="top">
       <a href="https://github.com/mwahyuk/renclip-releases"><b>RenClip</b></a><br />
       Turns long videos (YouTube, Twitch, Google Drive or your own files) into vertical clips for TikTok, Shorts and Reels, with word-by-word captions and the speaker's face kept in frame.<br />
-      <sub>Built on <a href="https://github.com/galihjuansaputra/cheat-clip-pro">Cheat Clip PRO</a> by Galih Prastya Juansaputra</sub>
+      <sub>Tauri · React · Python · FastAPI · FFmpeg · Built on <a href="https://github.com/galihjuansaputra/cheat-clip-pro">Cheat Clip PRO</a> by Galih Prastya Juansaputra</sub>
     </td>
   </tr>
   <tr>
