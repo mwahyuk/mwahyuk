@@ -52,7 +52,7 @@ At work I also build and maintain data and dashboard apps for a government agenc
     </td>
     <td valign="top">
       <a href="https://github.com/mwahyuk/renisland-releases"><b>RenIsland</b></a><br />
-      Puts a dynamic island at the top of the Windows screen, with music, timers, notifications and over 30 small tools. An optional top bar and dock can replace the Windows taskbar. Free and open source (GPL-3.0).<br />
+      Puts a dynamic island at the top of the Windows screen, with music, timers, notifications and over 30 small tools. An optional top bar and dock can replace the Windows taskbar, and a live wallpaper puts widgets on the desktop. Free and open source (GPL-3.0).<br />
       <sub>Tauri · Rust · React · Built on <a href="https://github.com/andrealo20/crest">Crest</a> by Andrea Loroni</sub>
     </td>
   </tr>
@@ -62,18 +62,22 @@ At work I also build and maintain data and dashboard apps for a government agenc
 
 ## Private and work projects
 
-The code for these is private, so they are described here instead of linked.
+The code for these is private, so they are described here. Where the app itself is public, there is a link to it.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | **BCC (Badan POM Command Center)** | Portal and dashboard hub of Badan POM. I took over the production code and am modernizing it: upgraded to Laravel 13 and PHP 8.4, moved the screens to Vue 3 with Inertia, tightened security across the app, and rebuilt the dashboard viewer so Tableau dashboards are embedded through trusted tickets and fit the screen. | Laravel · PHP · Vue · Inertia · MySQL · Docker · Tableau |
+| **RenDatos** | Documentation hub for a data team: Tableau dashboards, APIs and WebGIS layers linked to the Apache NiFi flows that feed them. Logs every data pull, reports failures to Telegram, and keeps a searchable data element catalog with Excel import and export. | Go · Svelte · Inertia · Docker |
 | **Data Dictionary Generator** | Builds a data element standard (data dictionary) from uploaded spreadsheets and CSV files. Runs fully offline with a local LLM and RAG; every AI draft has to be reviewed by a person before it becomes final. Exports to CSV, Excel and PDF. | Python · FastAPI · React · Ollama · ChromaDB |
 | **Story Tale** | Validation and judging app for a data storytelling competition, with separate roles for validators, judges and the organizer. | Next.js · Supabase |
 | **CDI Styles** | Design system package that themes the INA Digital Design System components for BPOM CDI, so internal Vue apps share one look. | Vue 3 · Tailwind CSS v4 |
 | **Bis Jemputan** | Office shuttle bus manager: buses, pick-up points and times, weekly ride choices, monthly fees and cash book. Sign-in with passkeys and two-factor codes. | React · Express · SQLite |
 | **Konsumsi Rapat** | Records meeting catering per employee and enforces the rule of one meal or snack of each kind per person per day. | React · Express · SQLite |
-| **WayDrive** | File delivery and media streaming gateway that stores files on Telegram, used by my personal assistant apps. | Go · Vercel |
-| **Way Health** | Zepp OS mini app for the Amazfit Active 2 that syncs heart rate, SpO2, sleep and activity data to my assistant every hour. | Zepp OS |
+| **Way Assistant** | My personal AI assistant on Telegram, with a web dashboard. Turns text, voice notes and photos into tasks, calendar events, expenses and notes, and moves on to the next AI provider when one fails. | React · TanStack Start · Supabase · Cloudflare Workers |
+| **WayDrive** | File delivery and media streaming gateway that stores files on Telegram, used by Way Assistant. | Go · Vercel |
+| **Way Health** | Zepp OS mini app for the Amazfit Active 2 that syncs heart rate, SpO2, sleep and activity data to Way Assistant every hour. Comes with four watch faces. | Zepp OS |
+| **WayGen QR** | QR code studio with live preview, custom frames and colors, dynamic codes and scan analytics. [Try it](https://waygen-qr.vercel.app) | React · TanStack Start · Supabase |
+| **Bimbel CERDAS** | Website for a tutoring and English course center in Cibinong, in Indonesian and English, with an admin panel for its content. [Visit](https://bimbel-cerdas-sooty.vercel.app) | React · Vite · Firebase |
 
 ---
 
@@ -83,7 +87,7 @@ The code for these is private, so they are described here instead of linked.
 | --- | --- |
 | [Ritme Penyelamat](https://github.com/mwahyuk/ritme-penyelamat) | CPR chest-compression rhythm trainer that runs in the browser, offline. Built for the IBM AI Builders Challenge. |
 | [Roti Dampit ERP](https://github.com/mwahyuk/rotidampit) | Operations system for a small bakery: point of sale, warehouse, production and reports, with role-based access. [Try it](https://rotidampit.vercel.app) |
-| [Kiddo Games](https://github.com/mwahyuk/kids-games) | Nine learning games for children aged 4–6, installable on a tablet and playable offline. [Try it](https://kids-games-mwahyuk.vercel.app) |
+| [Kiddo Games](https://github.com/mwahyuk/kids-games) | Nine learning games for children aged 4–6, installable on a tablet and playable offline. |
 | [CDI Vue Starter](https://github.com/mwahyuk/cdi-vue-starter) | Vue 3 + Tailwind v4 starter template with INA Digital Design System components themed for BPOM CDI. |
 | [DataBot Analyst](https://github.com/mwahyuk/databot-analyst-public) | Data analysis chatbot: questions asked in Indonesian are answered with charts, summary cards and tables. |
 
