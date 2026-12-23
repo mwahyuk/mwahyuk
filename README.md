@@ -15,11 +15,16 @@
 
 ## About
 
-I build apps for everyday work: **recording and summarizing meetings**, **turning videos into clips**, and **small systems** that replace manual record-keeping in offices and small businesses.
+I turn manual office work into apps people actually use:
 
-Most of them run on Windows as desktop apps, or on the web as apps you can use straight from your phone.
+- **Desktop apps for Windows** that record and summarize meetings, cut long videos into clips, and keep everyday tools at the top of the screen.
+- **Internal systems and dashboards** for offices and small businesses: shuttle bus fees, meeting catering, bakery sales, competition judging.
+- **Data tools** that document dashboards, APIs and data standards, and report when a data pull fails.
+- **AI where it saves typing**, such as drafting meeting minutes, or turning a Telegram message into a task or an expense.
 
-At work I also build and maintain data and dashboard apps for a government agency, from the database side to the screens people use every day.
+At work I build and maintain data and dashboard apps for a government agency, from the database to the screens people use every day.
+
+**Open for projects.** Reach me through [way.web.id](https://way.web.id) or the links above.
 
 ---
 
