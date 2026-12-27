@@ -23,7 +23,7 @@ I build software that takes over repetitive work, from the first idea to an app 
 - **Data tools** that document dashboards and APIs, report when a data pull fails, and reach locked-down databases safely.
 - **AI where it saves typing**, such as drafting meeting minutes, picking the best moments of a video, or turning a Telegram message into a task.
 
-The Ren apps share a design system I built, so a new one starts from tested parts instead of a blank page.
+I also built my own design system, so a new app can start from tested parts instead of a blank page.
 
 At work I build and maintain data and dashboard apps for a government agency, from the database to the screens people use every day.
 
@@ -89,7 +89,7 @@ The code for these is private, so they are described here, with a link to some o
 | **Data Dictionary Generator** | Builds a data element standard (data dictionary) from uploaded spreadsheets and CSV files. Runs fully offline with a local LLM and RAG; every AI draft has to be reviewed by a person before it becomes final. Exports to CSV, Excel and PDF. | Python · FastAPI · React · Ollama · ChromaDB |
 | **Story Tale** | Validation and judging app for a data storytelling competition, with separate roles for validators, judges and the organizer. | Next.js · Supabase |
 | **NiFi Secure Path** | Lets Apache NiFi read databases that only accept connections from their own server, without opening a new port on it. Traffic goes through one gateway with mutual TLS. Comes with installers, runbooks and a management app. | frp · mTLS · Docker · Shell · Svelte |
-| **RenUI Design System** | The design system behind the Ren apps: 103 components that work the same in Svelte, React and plain HTML, with light and dark palettes and 92 written UI rules. An MCP server lets AI coding agents find components and check their pages. | Astro · Svelte · React · Cloudflare |
+| **RenUI Design System** | A design system for the Ren app family: 103 components that work the same in Svelte, React and plain HTML, with light and dark palettes and 92 written UI rules. An MCP server lets AI coding agents find components and check their pages. | Astro · Svelte · React · Cloudflare |
 | **CDI Styles** | Design system package that themes the INA Digital Design System components for BPOM CDI, so internal Vue apps share one look. | Vue 3 · Tailwind CSS v4 |
 | **Bis Jemputan** | Office shuttle bus manager: buses, pick-up points and times, weekly ride choices, monthly fees and cash book. Sign-in with passkeys and two-factor codes. | React · Express · SQLite |
 | **Konsumsi Rapat** | Records meeting catering per employee and enforces the rule of one meal or snack of each kind per person per day. | React · Express · SQLite |
