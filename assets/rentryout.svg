@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#161616"/>
-  <path d="M150 362V150h104c58 0 96 34 96 86 0 40-24 70-62 82l74 44h-72l-64-40h-28v40z" fill="#ffffff"/>
-  <circle cx="376" cy="150" r="26" fill="#6b62f2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- RenTryout app icon: the options of a question, and the picked one in the blue-to-green gradient. -->
+  <defs>
+    <linearGradient id="hasil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="224" fill="#0a0a0a"/>
+  <!-- hairline edge so the tile stays visible on dark taskbars -->
+  <rect x="36" y="36" width="952" height="952" rx="220" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="8"/>
+  <rect x="236" y="236" width="144" height="144" rx="72" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="436" y="236" width="352" height="144" rx="72" fill="#ffffff"/>
+  <rect x="236" y="440" width="144" height="144" rx="72" fill="#ffffff"/>
+  <rect x="436" y="440" width="352" height="144" rx="72" fill="url(#hasil)"/>
+  <rect x="236" y="644" width="144" height="144" rx="72" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="436" y="644" width="352" height="144" rx="72" fill="#ffffff"/>
 </svg>
