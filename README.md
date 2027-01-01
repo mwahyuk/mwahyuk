@@ -74,6 +74,16 @@ At work I build and maintain data and dashboard apps for a government agency, fr
       <sub>SvelteKit · Cloudflare Workers · D1</sub>
     </td>
   </tr>
+  <tr>
+    <td width="72" align="center" valign="top">
+      <a href="https://rentrip.way.web.id"><img src="./assets/rentrip.svg" width="56" height="56" alt="RenTrip logo" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://rentrip.way.web.id"><b>RenTrip</b></a><br />
+      Turns a Google Maps Timeline export into a cinematic travel video: routes drawn over satellite imagery, a running distance counter, music and sound effects. The video is made in the browser, so the location file is never uploaded, and home and office are hidden before anything is drawn. In Indonesian.<br />
+      <sub>JavaScript · MapLibre GL · WebCodecs · Cloudflare Workers · Neon Postgres</sub>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -90,6 +100,7 @@ The code for these is private, so they are described here, with a link to some o
 | **Story Tale** | Validation and judging app for a data storytelling competition, with separate roles for validators, judges and the organizer. | Next.js · Supabase |
 | **NiFi Secure Path** | Lets Apache NiFi read databases that only accept connections from their own server, without opening a new port on it. Traffic goes through one gateway with mutual TLS. Comes with installers, runbooks and a management app. | frp · mTLS · Docker · Shell · Svelte |
 | **RenUI Design System** | A design system for the Ren app family: 103 components that work the same in Svelte, React and plain HTML, with light and dark palettes and 92 written UI rules. An MCP server lets AI coding agents find components and check their pages. | Astro · Svelte · React · Cloudflare |
+| **RenID** | One sign-in for every Ren app over OpenID Connect, with Google, email, passkeys and two-factor codes. Used by RenTrip first. | Better Auth · Cloudflare Workers · Neon Postgres |
 | **CDI Styles** | Design system package that themes the INA Digital Design System components for BPOM CDI, so internal Vue apps share one look. | Vue 3 · Tailwind CSS v4 |
 | **Bis Jemputan** | Office shuttle bus manager: buses, pick-up points and times, weekly ride choices, monthly fees and cash book. Sign-in with passkeys and two-factor codes. | React · Express · SQLite |
 | **Konsumsi Rapat** | Records meeting catering per employee and enforces the rule of one meal or snack of each kind per person per day. | React · Express · SQLite |
