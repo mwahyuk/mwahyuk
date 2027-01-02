@@ -18,7 +18,7 @@
 I build software that takes over repetitive work, from the first idea to an app people can install or open:
 
 - **Windows apps** that write up meetings, cut long videos into clips, and keep everyday tools at the top of the screen, with an Android companion for the phone.
-- **Web apps for the public**, such as a practice exam site for the civil service test, with sign-in, QRIS payments and an admin panel.
+- **Web apps for the public**, such as a practice exam site for the civil service test and a travel video maker, with QRIS payments, admin panels, and one account that signs in to both.
 - **Internal systems** for offices and small businesses: shuttle bus fees, meeting catering, bakery sales, competition judging.
 - **Data tools** that document dashboards and APIs, report when a data pull fails, and reach locked-down databases safely.
 - **AI where it saves typing**, such as drafting meeting minutes, picking the best moments of a video, or turning a Telegram message into a task.
@@ -80,7 +80,7 @@ At work I build and maintain data and dashboard apps for a government agency, fr
     </td>
     <td valign="top">
       <a href="https://rentrip.way.web.id"><b>RenTrip</b></a><br />
-      Turns a Google Maps Timeline export into a cinematic travel video: routes drawn over satellite imagery, a running distance counter, music and sound effects. The video is made in the browser, so the location file is never uploaded, and home and office are hidden before anything is drawn. In Indonesian.<br />
+      Turns a Google Maps Timeline export into a cinematic travel video: routes drawn over satellite, street, light or night maps, a running distance counter, music and sound effects. The video is made in the browser, so the location file is never uploaded, and home and office are hidden before anything is drawn. In Indonesian.<br />
       <sub>JavaScript · MapLibre GL · WebCodecs · Cloudflare Workers · Neon Postgres</sub>
     </td>
   </tr>
@@ -99,12 +99,13 @@ The code for these is private, so they are described here, with a link to some o
 | **Data Dictionary Generator** | Builds a data element standard (data dictionary) from uploaded spreadsheets and CSV files. Runs fully offline with a local LLM and RAG; every AI draft has to be reviewed by a person before it becomes final. Exports to CSV, Excel and PDF. | Python · FastAPI · React · Ollama · ChromaDB |
 | **Story Tale** | Validation and judging app for a data storytelling competition, with separate roles for validators, judges and the organizer. | Next.js · Supabase |
 | **NiFi Secure Path** | Lets Apache NiFi read databases that only accept connections from their own server, without opening a new port on it. Traffic goes through one gateway with mutual TLS. Comes with installers, runbooks and a management app. | frp · mTLS · Docker · Shell · Svelte |
-| **RenUI Design System** | A design system for the Ren app family: 103 components that work the same in Svelte, React and plain HTML, with light and dark palettes and 92 written UI rules. An MCP server lets AI coding agents find components and check their pages. | Astro · Svelte · React · Cloudflare |
-| **RenID** | One sign-in for every Ren app over OpenID Connect, with Google, email, passkeys and two-factor codes. Used by RenTrip first. | Better Auth · Cloudflare Workers · Neon Postgres |
+| **RenUI Design System** | A design system for the Ren app family: 107 components that work the same in Svelte, React and plain HTML, with light and dark palettes and 96 written UI rules. An MCP server lets AI coding agents find components and check their pages. | Astro · Svelte · React · Cloudflare |
+| **RenID** | One account for the Ren apps over OpenID Connect, with Google, email or a passkey. Accounts with a password must also have a passkey, an authenticator app or an email code. Comes with a portal of connected apps and a list of signed-in devices. Live in RenTrip and RenTryout. [Visit](https://id.way.web.id) | Better Auth · Cloudflare Workers · Neon Postgres |
+| **RenCharset** | Windows desktop studio for 3D animal characters: twelve species shaped live with sliders, dressed from a wardrobe of 82 pieces, posed or animated, and exported as GLB, PNG, GIF or MP4. Works offline. | Electron · React · Three.js · SQLite |
 | **CDI Styles** | Design system package that themes the INA Digital Design System components for BPOM CDI, so internal Vue apps share one look. | Vue 3 · Tailwind CSS v4 |
 | **Bis Jemputan** | Office shuttle bus manager: buses, pick-up points and times, weekly ride choices, monthly fees and cash book. Sign-in with passkeys and two-factor codes. | React · Express · SQLite |
 | **Konsumsi Rapat** | Records meeting catering per employee and enforces the rule of one meal or snack of each kind per person per day. | React · Express · SQLite |
-| **Way Assistant** | My personal AI assistant on Telegram, with a web dashboard. Turns text, voice notes and photos into tasks, calendar events, expenses and notes, and moves on to the next AI provider when one fails. | React · TanStack Start · Supabase · Cloudflare Workers |
+| **Way Assistant** | My personal AI assistant on Telegram, with a web dashboard. Turns text, voice notes and photos into tasks, calendar events, expenses and notes, sorts saved links by topic, and moves on to the next AI provider when one fails. | React · TanStack Start · Supabase · Cloudflare Workers |
 | **WayDrive** | File delivery and media streaming gateway that stores files on Telegram, used by Way Assistant. | Go · Vercel |
 | **Way Health** | Zepp OS mini app for the Amazfit Active 2 that syncs heart rate, SpO2, sleep and activity data to Way Assistant every hour. Comes with four watch faces. | Zepp OS |
 | **WayGen QR** | QR code studio with live preview, custom frames and colors, dynamic codes and scan analytics. [Try it](https://waygen-qr.vercel.app) | React · TanStack Start · Supabase |
